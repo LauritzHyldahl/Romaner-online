@@ -1,0 +1,153 @@
+<!doctype html><html lang="da"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lauritz Lunding · Romaner</title>
+<style>
+*{box-sizing:border-box}body{--paper:#faf8f2;--ink:#212f31;--accent:#884531;--rule:#cec8bb;margin:0 auto;width:min(92%,1220px);background:var(--paper);color:var(--ink);font:18px/1.6 Georgia,serif}body.dark{--paper:#182325;--ink:#fff7e6;--rule:#526063;--accent:#efb596}
+header,footer,nav,.tools{display:flex;align-items:center;justify-content:space-between;gap:20px}header,footer{padding:24px 0;border-bottom:1px solid var(--rule)}footer{margin-top:76px;border-top:1px solid var(--rule);border-bottom:none;font:14px Arial}
+a,button{color:inherit;text-decoration:none;cursor:pointer}button,nav a,.download,.read{font:16px Arial}button{background:none;border:none;padding:9px}nav a:hover,.download:hover{text-decoration:underline}header>a{display:flex;align-items:center;gap:12px;font-size:26px;letter-spacing:-.7px}svg{display:block}h1,h2{font-weight:400;line-height:1.06;letter-spacing:-.04em}h1{text-align:center;font-size:clamp(54px,6vw,86px);margin:56px 0 20px}.orn{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--accent);margin-bottom:60px}.orn:before,.orn:after{content:'';height:1px;width:62px;background:var(--rule)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:5%}.book{display:grid;grid-template-columns:44% auto;gap:7%;align-items:center}.cover{aspect-ratio: .66;position:relative;container-type:inline-size;text-align:center;color:#ffedc8;box-shadow:1px 2px #b7ad99,3px 4px #ede4d2,4px 5px #62574a,4px 14px 22px #291b1033;border-radius:3px 5px 5px 3px;overflow:hidden;background:#113743}.cover:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#0005,transparent 2%,#fff2 4%,#0004 6%,transparent 8%,#fff1 90%,#0002)}
+.cover svg{position:absolute;width:100%;height:100%}.cover span,.cover small{position:relative;display:block}.cover small{font-size:5cqw;letter-spacing:.18em;margin:14% 0 8%;text-transform:uppercase}.cover span{font-size:16cqw;letter-spacing:-.05em;line-height:1}.cover.red{background:#833c30}.red span{font-size:18cqw;margin-top:16%}
+h2{font-size:clamp(32px,3.3vw,48px);margin:12px 0}.label{font: bold 13px Arial;color:var(--accent);letter-spacing:.14em;text-transform:uppercase}.read{display:inline-block;background:var(--ink);color:var(--paper);padding:15px 24px;border-radius:4px}.read:hover{opacity:.83}.download{display:inline-block;font-size:14px;border-bottom:1px solid var(--rule);margin:18px 12px 0 0}.quote{text-align:center;margin:30px 0 0;align-self:end;border-top:1px solid var(--rule);padding-top:24px;font:italic clamp(23px,2.4vw,36px) Georgia}.quote div{margin-top:17px}
+article{max-width:660px;margin:40px auto;font-size:1.3rem;line-height:1.78}article h1{font-size:2.6em}article p{margin:.4em 0}article p+p{text-indent:1.3em}.tools{flex-wrap:wrap;font:16px Arial;border-bottom:1px solid var(--rule);padding-bottom:12px}summary{cursor:pointer}details[open]{flex:1 0 100%;min-width:0}
+details[open] summary{z-index:1;border-bottom:1px solid var(--rule);padding:13px 0}
+details a[aria-current]{background:color-mix(in srgb,var(--accent) 12%,var(--paper));border-left:4px solid var(--accent);padding-left:6px;font-weight:bold}
+details a small{font-size:.8em;color:var(--accent)}
+details a span{font-variant-numeric:tabular-nums;color:var(--accent);text-align:right}summary{position:sticky;top:0;background:#faf8f2;padding:6px 0}details a{display:grid;grid-template-columns:3ch 1fr;gap:10px;align-items:baseline;padding:12px 10px;line-height:1.4;border-bottom:1px solid var(--rule)}article nav{margin-top:45px;display:flex}nav a:first-child{justify-self:start}nav a:last-child{justify-self:end}article nav a{padding:12px;border:1px solid var(--rule)}
+@media(max-width:1050px){.grid{grid-template-columns:1fr;gap:56px;max-width:650px;margin:auto}.book{grid-template-columns:38% auto}h2{font-size:42px}}
+@media(max-width:600px){header>a{font-size:21px;gap:5px}header>a svg{width:26px}nav{gap:6px}header nav a:first-child{display:none}header{padding:16px 0}h1{margin-top:32px}.orn{margin-bottom:32px}.book{gap:5%;grid-template-columns:39% auto;align-items:start}.book p{font-size:16px;line-height:1.4;margin:12px 0}.label{font-size:11px}h2{font-size:28px;margin:6px 0}.read{padding:12px 17px}.download{margin:12px 7px 0 0}.tools{gap:5px}article h1{font-size:2em}footer{font-size:12px}}
+.resume{display:block;line-height:1.35;margin-bottom:12px;padding:12px 14px}.resume+.read{background:none;color:var(--ink);padding:6px 0;text-decoration:underline}details summary{background:var(--paper)}
+
+
+.folio{display:flex;align-items:center;justify-content:center;gap:1em;margin:1.55em 0;color:var(--accent);font:16px Georgia,serif;text-indent:0;font-variant-numeric:tabular-nums}
+.folio::before,.folio::after{content:"";flex:1;border-top:1px solid var(--rule)}
+@media(max-width:650px){article nav{display:flex;flex-wrap:wrap}}
+.cover.essay{background:#444733}
+</style>
+<header><a href="#romaner"><svg width="37" height="35" viewBox="0 0 38 35" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M19 30Q11 25 2 27V5Q11 3 19 9Q27 3 36 5V27Q27 25 19 30V9M6 9Q11 9 15 12M23 12Q28 9 32 9"/></svg>Lauritz Lunding</a><nav><a href="#romaner">Romaner</a><a href="#om">Om mig</a><button aria-label="Skift mellem lys og mørk baggrund" onclick="document.body.classList.toggle('dark')"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 14A9 9 0 0 1 10 3A9 9 0 0 0 21 14Z"/></svg></button></nav></header>
+<main></main><footer>© Lauritz Lunding <a href="#romaner">Til forsiden</a></footer>
+<script src="books.js?v=21"></script><script>
+const titles=['Sindets spind','Tyskeren','At være og at vide'],desc=['En skolemorgen i 2009 står Annika med en paraply i hånden. I familien er der meget, Lars troede, han forstod.','På sin første skoledag i den tyske skole får Moritz en slikpose. Her begynder fortællingen om hans opvækst.','Et essay om bevidsthed og erkendelsens grænser.'],main=document.querySelector('main')
+let size=1.3
+function art(i){
+let s='<svg viewBox="0 0 240 364" xmlns="http://www.w3.org/2000/svg">'
+if(!i)for(let j=0;j<90;j++)s+='<ellipse cx="124" cy="266" rx="132" ry="49" fill="none" stroke="#efc68b" stroke-width=".58" transform="rotate('+j*2+' 124 302)"/>'
+else if(i===2){
+for(let j=0;j<20;j++)s+='<ellipse cx="120" cy="228" rx="'+(22+j*6)+'" ry="'+(11+j*3)+'" fill="none" stroke="#dac49b" stroke-width=".65" transform="rotate(-32 120 228)"/>'
+}else{
+s+='<circle cx="151" cy="219" r="52" fill="#edb879"/>'
+;['#ca7850','#ac553a','#73362b','#492927','#281e21'].forEach((c,j)=>{s+='<path fill="'+c+'" d="M0 365 '+Array.from({length:241},(_,x)=>'L'+x+' '+(238+j*21+14*Math.sin(x/56+j*2)+4*Math.cos(x/19+j)+Math.sin(x*77)*2)).join('')+'V365Z"/>'})
+function branch(x,y,l,a,d){let u=x+l*Math.sin(a),v=y-l*Math.cos(a);s+='<path d="M'+x+' '+y+'L'+u+' '+v+'" stroke="#2b2020" stroke-width="'+(l/12)+'" stroke-linecap="round"/>';if(d){branch(u,v,l*.76,a+.26+.22*Math.sin(x),d-1);branch(u,v,l*.71,a-.48+.22*Math.cos(y),d-1)}}
+branch(79,324,52,-.08,9)}
+return s+'<filter id="grain'+i+'"><feTurbulence baseFrequency=".7" numOctaves="3"/></filter><rect width="100%" height="100%" filter="url(#grain'+i+')" opacity=".24"/></svg>'}
+history.scrollRestoration='manual'
+let active=null, timer
+const key=i=>'lauritz.reader.v1.'+i
+function bookmark(i){
+ try{
+  const m=JSON.parse(localStorage.getItem(key(i)))
+  if(i===1 && m?.j===34 && m.chapter==='Moritz’ forvandling'){m.j=35;delete m.page}
+  if(i===1 && m?.j===2 && !m.chapter)m.j=3
+  if(i===1 && m?.chapter==='På bakken' && m.j===31){m.j=32;delete m.page}
+  if(m && Number.isInteger(m.j) && Number.isInteger(m.p) && m.p>=0 &&
+    books[i]?.[m.j]?.[1][m.p] && Number.isFinite(m.offset) && m.offset>=0 && m.offset<=1)return m
+ }catch{}
+}
+function savedPage(i,m){
+ const marks=pageStarts[i][m.j]
+ if(marks.some(mark=>mark[2]===m.page))return m.page
+ // Older bookmarks store only the paragraph and relative position.
+ const word=m.offset*books[i][m.j][1][m.p].trim().split(/\s+/).length
+ let page=marks[0][2]
+ for(const [p,w,n] of marks){
+  if(p>m.p || (p===m.p && w>word))break
+  page=n
+ }
+ return page
+}
+function resumeLink(i){
+ const m=bookmark(i)
+ return m?'<a class="read resume" href="#'+i+'-'+m.j+'-continue">Fortsæt læsningen fra side '+savedPage(i,m)+'</a>':''
+}
+function remember(){
+ clearTimeout(timer);timer=null
+ if(!active || active.details.open)return
+ const {i,j,paragraphs}=active
+ let lo=0, hi=paragraphs.length-1
+ while(lo<hi){
+  const mid=(lo+hi)>>1
+  if(paragraphs[mid].getBoundingClientRect().bottom<=0)lo=mid+1
+  else hi=mid
+ }
+ const rect=paragraphs[lo].getBoundingClientRect()
+ if(!rect.height)return
+ const offset=Math.min(1,Math.max(0,-rect.top/rect.height))
+ const marks=pageStarts[i][j]
+ const index=active.folios.findIndex(el=>el.getBoundingClientRect().bottom>0)
+ const page=marks[index<0?marks.length-1:index][2]
+ try{localStorage.setItem(key(i),JSON.stringify({j,page,chapter:books[i][j][0],p:lo,offset,top:scrollY<=0}))}catch{}
+}
+addEventListener('scroll',()=>{
+ if(active && !timer)timer=setTimeout(()=>{timer=null;remember()},180)
+},{passive:true})
+addEventListener('pagehide',remember)
+document.addEventListener('visibilitychange',()=>{if(document.hidden)remember()})
+function startReading(i,j,resume){
+ const paragraphs=main.querySelectorAll('section p')
+ const m=resume && bookmark(i)
+ active={i,j,paragraphs,folios:Array.from(main.querySelectorAll('section .folio')),details:main.querySelector('details')}
+ if(m && m.j===j && !m.top){
+  const rect=paragraphs[m.p].getBoundingClientRect()
+  scrollTo(0,scrollY+rect.top+rect.height*m.offset)
+ }else scrollTo(0,0)
+ remember()
+}
+
+const pageStarts=[[[[0,0,1]],[[0,0,2],[12,0,3],[31,24,4],[47,0,5],[59,0,6],[64,21,7],[70,29,8],[77,0,9],[91,0,10],[102,0,11]],[[0,0,12],[5,0,13],[9,31,14],[14,0,15],[27,0,16],[41,39,17],[53,0,18],[60,0,19],[74,0,20],[85,0,21]],[[0,0,22],[11,0,23],[21,0,24],[38,0,25],[53,0,26],[70,0,27],[89,0,28]],[[0,0,29],[10,0,30],[25,23,31],[44,0,32],[58,0,33],[82,0,34],[99,33,35],[112,0,36],[132,0,37],[146,41,38],[160,20,39],[175,0,40],[197,0,41],[213,0,42],[230,0,43],[248,0,44],[265,0,45],[278,20,46],[295,0,47]],[[0,0,48],[15,0,49],[27,0,50],[38,22,51],[45,51,52],[58,0,53],[68,19,54],[79,0,55],[91,25,56],[100,0,57],[110,0,58],[121,19,59]],[[0,0,60],[10,0,61],[23,0,62],[35,0,63],[51,0,64],[63,41,65],[79,0,66],[98,0,67],[113,0,68],[126,20,69],[137,0,70],[151,0,71],[165,19,72],[180,20,73],[197,0,74],[215,0,75],[227,0,76]],[[0,0,77],[12,33,78],[23,54,79],[35,0,80],[41,25,81],[50,20,82],[62,0,83],[75,0,84],[93,0,85],[108,21,86],[126,0,87],[143,0,88],[165,0,89],[181,0,90],[198,0,91],[214,24,92],[233,25,93],[251,0,94]],[[0,0,95],[17,0,96],[35,0,97],[55,0,98],[74,39,99],[91,0,100],[108,0,101],[124,0,102],[140,0,103]],[[0,0,104],[15,0,105],[37,0,106],[54,0,107],[74,0,108],[91,22,109],[108,20,110],[131,0,111],[154,0,112],[175,0,113],[200,0,114],[218,0,115],[235,22,116],[260,0,117],[284,0,118],[306,0,119],[330,0,120],[356,0,121],[377,0,122]],[[0,0,123],[19,0,124],[41,0,125],[58,0,126],[80,24,127],[95,0,128],[113,0,129],[134,0,130],[157,0,131],[179,23,132],[201,0,133],[220,0,134]],[[0,0,135],[18,0,136],[41,0,137],[63,0,138],[82,22,139],[98,0,140],[119,32,141],[138,0,142],[156,0,143],[179,0,144],[198,0,145],[217,0,146],[232,0,147],[248,0,148],[265,0,149],[281,0,150],[294,0,151],[309,0,152],[323,0,153],[343,0,154],[361,0,155],[385,0,156]],[[0,0,157],[16,0,158],[35,0,159],[56,0,160],[76,0,161],[95,0,162],[115,0,163],[135,0,164],[156,0,165],[176,0,166],[197,0,167],[211,0,168],[229,22,169],[250,0,170],[272,0,171],[292,0,172],[316,0,173],[337,0,174],[362,0,175],[380,23,176],[400,0,177],[421,0,178],[441,0,179],[461,0,180],[480,0,181],[505,0,182],[526,0,183],[546,0,184],[568,0,185]],[[0,0,186],[18,0,187],[40,0,188],[60,0,189],[80,0,190],[104,0,191],[123,0,192],[145,0,193],[167,0,194],[186,0,195],[203,0,196],[215,0,197],[226,0,198],[242,0,199],[262,0,200]],[[0,0,201],[16,23,202],[35,0,203],[52,22,204],[71,25,205],[94,0,206],[111,0,207],[132,22,208],[156,0,209],[180,0,210],[205,0,211],[226,0,212],[245,0,213],[262,0,214],[279,21,215],[297,0,216],[313,0,217],[336,0,218],[357,0,219]],[[0,0,220],[10,21,221],[28,0,222],[43,0,223],[56,0,224],[70,0,225],[89,0,226],[110,0,227],[130,20,228],[144,0,229],[165,0,230],[186,0,231],[208,0,232],[224,0,233]],[[0,0,234],[15,0,235],[36,0,236],[60,0,237],[80,0,238],[103,0,239],[123,19,240],[145,0,241],[169,0,242],[191,0,243],[215,0,244],[235,0,245]],[[0,0,246],[22,0,247],[44,0,248],[64,0,249],[84,0,250],[104,0,251],[127,0,252],[150,0,253],[171,0,254]],[[0,0,255],[17,0,256],[34,23,257],[53,0,258],[76,0,259],[100,0,260],[121,0,261],[142,0,262],[166,0,263],[186,0,264],[209,0,265],[230,0,266],[253,0,267],[276,0,268]],[[0,0,269],[14,0,270],[35,0,271],[55,0,272],[78,0,273],[98,0,274],[114,0,275],[132,32,276],[157,0,277],[176,0,278],[199,0,279]],[[0,0,280],[17,0,281],[30,0,282],[50,0,283],[72,0,284],[90,0,285],[110,0,286],[131,0,287],[149,0,288],[171,0,289],[191,0,290],[208,0,291],[222,0,292],[244,0,293],[261,0,294]],[[0,0,295],[18,0,296],[41,0,297],[64,19,298],[86,0,299],[107,20,300],[125,0,301],[143,0,302],[167,0,303],[192,0,304],[213,0,305],[237,26,306]],[[0,0,307],[21,0,308],[38,0,309],[58,0,310],[76,0,311],[96,0,312],[117,0,313],[137,22,314],[162,0,315],[179,0,316],[201,0,317],[221,0,318],[242,0,319],[265,0,320]],[[0,0,321],[22,0,322],[42,0,323],[64,0,324],[84,0,325],[108,0,326],[127,0,327],[147,0,328],[167,0,329],[191,0,330],[210,0,331],[231,0,332],[257,0,333]],[[0,0,334],[21,0,335],[45,0,336],[67,0,337],[88,0,338],[107,0,339],[126,0,340],[147,0,341],[167,0,342],[189,0,343],[205,22,344],[224,0,345],[250,0,346],[275,0,347]],[[0,0,348],[22,0,349],[42,0,350],[63,0,351],[86,0,352],[111,0,353],[137,0,354],[157,0,355]],[[0,0,356],[19,0,357],[37,0,358],[58,36,359],[78,0,360],[97,0,361],[115,0,362],[137,0,363],[154,0,364],[174,0,365],[196,0,366]],[[0,0,367],[16,0,368],[38,0,369],[59,0,370],[84,0,371],[105,0,372],[130,0,373],[156,0,374],[175,0,375],[195,0,376]],[[0,0,377],[12,0,378],[38,0,379],[62,0,380],[86,0,381],[107,0,382],[128,0,383],[153,0,384],[178,0,385],[201,0,386],[224,0,387],[248,0,388],[265,0,389],[277,0,390],[295,0,391],[315,0,392],[333,0,393],[354,0,394]],[[0,0,395],[20,0,396],[45,0,397],[69,0,398],[89,0,399],[112,0,400],[131,0,401],[155,0,402],[171,0,403]],[[0,0,404],[14,0,405],[31,0,406],[50,0,407],[74,0,408],[97,0,409],[119,0,410],[143,0,411]],[[0,0,412],[18,0,413],[35,0,414],[54,0,415],[71,0,416],[95,0,417],[115,0,418],[135,0,419],[156,0,420],[176,20,421],[194,0,422],[214,0,423],[233,0,424],[253,0,425]],[[0,0,426],[17,0,427],[33,0,428],[49,20,429],[66,0,430],[82,0,431],[107,0,432]],[[0,0,433],[11,0,434],[26,0,435],[39,0,436],[54,20,437],[75,0,438],[92,0,439],[111,0,440]],[[0,0,441],[13,24,442],[30,0,443],[41,20,444],[52,0,445]],[[0,0,446],[13,0,447],[30,23,448],[46,0,449]],[[0,0,450],[9,0,451],[15,57,452],[24,0,453],[33,0,454]],[[0,0,455],[8,23,456],[22,25,457],[32,0,458]],[[0,0,459],[10,0,460],[25,40,461],[37,44,462],[51,0,463]],[[0,0,464],[14,22,465],[32,0,466],[50,0,467],[63,0,468],[82,0,469],[102,0,470]],[[0,0,471],[12,24,472],[24,25,473],[41,0,474],[55,0,475],[71,0,476],[90,0,477],[107,0,478],[125,0,479]],[[0,0,480],[16,0,481],[35,0,482],[52,0,483],[71,0,484],[89,0,485],[103,0,486],[123,0,487]],[[0,0,488],[15,0,489],[32,0,490],[52,0,491],[69,0,492],[87,0,493],[103,0,494]],[[0,0,495],[13,21,496],[30,0,497],[47,0,498],[65,0,499],[87,0,500],[106,0,501],[126,0,502],[144,0,503]],[[0,0,504],[16,0,505],[32,0,506],[50,0,507],[69,0,508],[89,0,509],[109,0,510],[125,0,511]],[[0,0,512],[12,0,513],[27,0,514],[43,0,515],[60,0,516],[78,0,517]],[[0,0,518],[17,0,519],[39,0,520],[59,0,521],[79,0,522],[98,0,523],[122,0,524],[140,0,525],[161,21,526],[181,22,527],[202,0,528],[220,0,529]],[[0,0,530],[18,0,531],[41,0,532],[57,0,533],[76,0,534],[99,0,535],[118,0,536],[134,0,537],[148,35,538],[171,0,539],[194,0,540],[218,0,541],[241,0,542],[261,22,543],[283,0,544],[301,0,545],[315,0,546],[335,0,547]],[[0,0,548],[18,0,549],[38,0,550],[58,0,551],[76,21,552],[96,0,553],[116,0,554],[139,0,555],[156,0,556],[176,0,557],[197,0,558],[219,0,559],[238,23,560],[259,0,561]],[[0,0,562],[14,0,563],[38,0,564],[56,0,565],[75,0,566],[98,0,567],[116,0,568],[134,36,569],[155,0,570],[179,0,571],[199,0,572],[217,0,573]],[[0,0,574],[13,0,575],[29,0,576],[43,0,577],[59,0,578],[75,0,579],[93,0,580],[108,0,581],[122,20,582],[142,0,583],[157,0,584],[172,0,585],[185,0,586]],[[0,0,587],[17,0,588],[34,0,589],[55,0,590],[75,0,591],[90,0,592],[109,0,593],[130,0,594],[148,0,595],[162,0,596],[178,0,597],[193,0,598],[210,21,599]],[[0,0,600],[15,0,601],[36,0,602],[57,0,603],[77,0,604],[99,0,605],[116,0,606],[138,0,607],[162,0,608],[180,0,609],[200,0,610],[218,0,611],[238,23,612],[257,0,613]],[[0,0,614],[13,36,615],[31,34,616],[42,0,617],[59,43,618],[77,0,619],[92,0,620]],[[0,0,621],[14,0,622],[31,21,623],[48,0,624],[66,0,625],[86,0,626],[106,0,627]],[[0,0,628],[18,0,629],[36,0,630],[53,26,631],[70,0,632],[89,0,633],[105,26,634],[123,0,635],[141,0,636],[160,0,637],[175,24,638],[193,0,639]],[[0,0,640],[14,0,641],[31,0,642],[51,0,643],[72,0,644],[95,0,645],[115,0,646],[134,0,647]],[[0,0,648],[17,0,649],[34,0,650],[48,0,651],[66,0,652],[81,19,653],[100,0,654],[117,0,655],[136,0,656],[158,0,657]],[[0,0,658],[15,0,659],[31,20,660],[51,0,661],[65,0,662],[84,0,663],[97,0,664],[111,22,665]]],[[[0,0,1],[11,34,2]],[[0,0,3],[12,0,4],[21,0,5]],[[0,0,6],[10,0,7],[20,0,8],[34,0,9]],[[0,0,10],[13,0,11],[24,26,12]],[[0,0,13],[9,0,14]],[[0,0,15],[10,0,16],[25,0,17]],[[0,0,18],[8,0,19],[26,0,20]],[[0,0,21],[7,0,22]],[[0,0,23],[8,0,24]],[[0,0,25],[7,0,26],[17,18,27]],[[0,0,28],[8,0,29],[25,0,30]],[[0,0,31],[7,0,32],[18,0,33]],[[0,0,34],[7,56,35]],[[0,0,36],[8,0,37],[15,23,38]],[[0,0,39],[8,0,40],[20,35,41]],[[0,0,42],[8,0,43],[22,0,44]],[[0,0,45],[6,23,46],[13,30,47]],[[0,0,48],[12,0,49]],[[0,0,50],[10,0,51],[23,0,52]],[[0,0,53],[12,22,54],[29,33,55],[43,0,56],[57,22,57],[73,0,58],[89,0,59]],[[0,0,60],[9,23,61],[21,0,62],[35,0,63],[45,0,64],[60,0,65],[71,0,66]],[[0,0,67],[11,0,68],[26,0,69]],[[0,0,70],[11,0,71],[26,0,72],[38,0,73],[55,0,74]],[[0,0,75],[19,0,76],[33,0,77],[47,0,78],[65,23,79],[83,0,80],[102,0,81]],[[0,0,82],[15,0,83],[37,0,84],[60,19,85],[78,0,86],[94,0,87],[118,0,88]],[[0,0,89],[12,0,90],[29,0,91],[42,30,92]],[[0,0,93],[13,0,94],[31,0,95],[52,0,96],[68,16,97],[86,19,98],[103,22,99]],[[0,0,100],[10,21,101],[23,0,102],[37,0,103],[57,0,104],[73,0,105],[88,0,106]],[[0,0,107],[8,0,108],[20,20,109]],[[0,0,110],[11,0,111],[21,24,112],[33,0,113],[44,31,114]],[[0,0,115],[19,0,116],[36,23,117],[55,0,118],[72,0,119]],[[0,0,120]],[[0,0,121],[15,0,122],[31,0,123],[53,0,124],[72,0,125]],[[0,0,126],[14,0,127]],[[0,0,128],[4,46,129],[9,47,130],[14,27,131]]]]
+const hfStart = pageStarts[1][34][0][2]
+const hfPages = [0, 10, 20, 30, 40, 55, 71, 89, 103, 118, 135, 148, 159].map((p,n)=>[p,0,hfStart+n])
+pageStarts[1][34].forEach(mark => mark[2] += hfPages.length)
+pageStarts[1].splice(34, 0, hfPages)
+pageStarts.push(books[2].map((_, index)=>[[0,0,index+1]]))
+function addFolios(i,j){
+ const marks=pageStarts[i][j],total=pageStarts[i].at(-1).at(-1)[2]
+ const ps=main.querySelectorAll('section p')
+ for(let n=marks.length-1;n>=0;n--){
+  const [index,words]=marks[n+1]||[ps.length,0]
+  const label=document.createElement('span')
+  label.className='folio'
+  label.textContent='Side '+marks[n][2]+' af '+total
+  if(!words)ps[index-1].append(label)
+  else{
+   const text=ps[index].firstChild
+   const at=Array.from(text.data.matchAll(/\S+/g))[words].index
+   text.splitText(at).before(label)
+  }
+ }
+}
+function render(reload=false){
+ remember()
+ active=null
+let hash=location.hash.slice(1),[i,j]=hash.split('-').map(Number)
+if(hash==='om')main.innerHTML='<article><h1>Om mig</h1><p>Jeg hedder Lauritz Lunding. I <i>Sindets spind</i> skriver jeg om Lars og Linda og deres to døtre, Annika og Karoline.</p><p>Med <i>Tyskeren</i> arbejder jeg på en anden måde. Jeg skriver Moritz’ historie én scene ad gangen. Først når scenerne er skrevet, beslutter jeg, hvordan de skal føjes sammen til en roman.</p><p>Jeg skriver stadig på begge romaner. Er der en scene, du bliver ved med at tænke på, eller noget, du savner i fortællingen? Du er meget velkommen til at dele dine kommentarer og forslag i gruppen <i>Forfatterforeningen</i> på Theta. Jeg læser dem alle og arbejder løbende de forslag ind i romanerne, som jeg synes passer til historierne.</p><br><a class="read" href="#romaner">Se romanerne</a></article>'
+else if(books[i]?.[j]){
+let [h,b]=books[i][j]
+main.innerHTML='<article style="font-size:'+size+'rem"><div class="tools"><details><summary>'+titles[i]+' · Indhold ('+books[i].length+')</summary>'+books[i].map(([t,paragraphs],n)=>{
+ const chapter = /^Kapitel (\d+)$/.exec(t)
+ const number = chapter ? chapter[1] : t==='Indledning' ? '' : n+1
+ const name = chapter ? paragraphs[0].split(/\s+Fortæller:/)[0] : t
+ return '<a href="#'+i+'-'+n+'"'+(n===j?' aria-current="location"':'')+'><span>'+(number ? number+'.' : '')+'</span><div>'+name+(n===j?' <small> · Du læser her</small>':'')+'</div></a>'}).join('')+'</details><div><button onclick="resizeText(-.1)">A−</button><button onclick="resizeText(.1)">A+</button></div></div><a class="download" target="_blank" rel="noopener" href="udskriv.html?v=18&amp;bog='+i+'&amp;fra='+j+'">Læs med sidetal · Udskriv fra dette afsnit</a>'+(i===2?'<div class="label">Filosofisk essay under udarbejdelse</div>':'')+'<h1>'+h+'</h1><section></section><nav><a href="'+(j?'#'+i+'-'+(j-1):'#romaner')+'">'+(j?'Forrige':'Romaner')+'</a><a href="'+(j+1<books[i].length?'#'+i+'-'+(j+1):'#romaner')+'">'+(j+1<books[i].length?'Næste · '+books[i][j+1][0]:'Til forsiden')+'</a></nav></article>'
+for(let t of b){let p=document.createElement('p');p.textContent=t;main.querySelector('section').append(p)}
+}else main.innerHTML='<h1>Romaner</h1><div class="orn">◆</div><div class="grid">'+titles.map((t,i)=>'<section style="display:grid;grid-template-rows:1fr auto"><div class="book"><a href="#'+i+'-0" class="cover '+(['','red','essay'][i])+'">'+art(i)+'<small>Lauritz Lunding</small><span>'+(i===2?'At være<br>og at vide':t.replace(' ','<br>'))+'</span></a><div><div class="label">'+(i===2?'Filosofisk essay under udarbejdelse':'Roman under udarbejdelse')+'</div><h2>'+t+'<small style="display:block;margin-top:12px;font:bold 17px/1.5 Arial;letter-spacing:normal;color:var(--accent)">'+pageStarts[i].at(-1).at(-1)[2]+' sider online · '+[548,90,3][i]+' sider i PDF</small></h2><p>'+desc[i]+'</p>'+resumeLink(i)+'<a class="read" href="#'+i+'-0">'+(i===2?'Læs essayet':'Læs manuskriptet')+'</a><br><a class="download" download href="'+i+'.pdf?v=3">Hent PDF</a><a class="download" download href="'+i+'.epub?v=3">Hent EPUB</a><br><a class="download" target="_blank" rel="noopener" href="udskriv.html?v=18&amp;bog='+i+'">Læs med sidetal · Udskriv hele bogen eller dele af den</a></div></div><div class="quote">»'+(i===2?'Måske har jeg taget noget af svaret med ind i spørgsmålet.':i?'Jeg kiggede ud ad vinduet. Solen fulgte stadig med.':books[0][0][1][0])+'«<div class="label">Fra '+t+'</div></div></section>').join('')+'</div>'
+if(books[i]?.[j]){
+ const resume=hash.endsWith('-continue')
+ if(resume)history.replaceState(null,'','#'+i+'-'+j)
+ addFolios(i,j)
+ startReading(i,j,resume || reload===true)
+
+ main.querySelector('details a[aria-current]').onclick=e=>{
+  e.preventDefault()
+  active.details.open=false
+  main.querySelector('h1').scrollIntoView()
+ }
+}else scrollTo(0,0)}
+function resizeText(d){size=Math.max(1,Math.min(2,size+d));document.querySelector('article').style.fontSize=size+'rem'}
+onhashchange=()=>render();render(performance.getEntriesByType('navigation')[0]?.type==='reload')
+</script></html>
