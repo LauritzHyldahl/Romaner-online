@@ -22,7 +22,7 @@ h2{font:4.7cqw/7cqw Bog;margin:0;height:12.45cqw}
 <button onclick="jump(starts[a.selectedIndex]+1)">Gå til afsnit</button> <button id="part">Udskriv valgte afsnit</button> <button id="all">Udskriv hele bogen</button>
 <div>Vælg A5 og slå browserens sidehoved og sidefod fra.</div></details></nav>
 <main></main>
-<script src="books.js?v=33"></script><script>
+<script src="books.js?v=34"></script><script>
 const params=new URLSearchParams(location.search),book=['1','2'].includes(params.get('bog'))?Number(params.get('bog')):0,bookTitle=['Sindets spind','Tyskeren','At være og at vide'][book]
 document.title=bookTitle+' · A5'
 document.querySelector('strong').textContent=bookTitle
